@@ -1,0 +1,44 @@
+[
+  {
+    "id": "insp-1",
+    "category": "Lessons",
+    "format": "Mistake → Lesson",
+    "template": "I used to [old belief/behavior].\n\nThen [event/turning point] happened.\n\nNow I [new belief/behavior].\n\n[One-line takeaway]",
+    "example": "I used to ship features the day I finished coding them.\n\nThen a Friday deploy took down checkout for 6 hours.\n\nNow I sit on every PR for 24 hours before merging.\n\nSpeed is a habit. So is caution."
+  },
+  {
+    "id": "insp-2",
+    "category": "Lists",
+    "format": "Numbered tactical list",
+    "template": "[N] [things] that [outcome]:\n\n1. [item]\n2. [item]\n3. [item]\n...",
+    "example": "5 habits that doubled my writing output:\n\n1. Write before checking email\n2. One draft, then walk away\n3. Edit only after 24 hours\n4. Cut the first paragraph, always\n5. Publish before you feel ready"
+  },
+  {
+    "id": "insp-3",
+    "category": "Contrarian",
+    "format": "Everyone says X, actually Y",
+    "template": "Everyone says [common belief].\n\nIn my experience, [contrarian take].\n\n[Supporting reason or example]",
+    "example": "Everyone says you need a big audience before you can sell anything.\n\nIn my experience, 200 engaged followers who trust you outsell 20,000 who don't.\n\nDepth beats reach at the start."
+  },
+  {
+    "id": "insp-4",
+    "category": "Story",
+    "format": "Before/after story",
+    "template": "[Time period] ago, [starting situation].\n\nToday, [current situation].\n\nWhat changed: [key shift]",
+    "example": "18 months ago, I was writing one tweet a week and getting nothing back.\n\nToday, I write daily and it's my biggest lead source.\n\nWhat changed: I stopped writing for everyone and started writing for one reader."
+  },
+  {
+    "id": "insp-5",
+    "category": "Question",
+    "format": "Open question + POV",
+    "template": "[Provocative question]?\n\n[Your answer/framework in 2-3 lines]",
+    "example": "Why do most solo founders quit content in month two?\n\nThey measure it like ads — immediate ROI. Content compounds. The payoff shows up in month six, not week two."
+  },
+  {
+    "id": "insp-6",
+    "category": "Framework",
+    "format": "Named framework",
+    "template": "The [Name] method for [outcome]:\n\n[Step 1]\n[Step 2]\n[Step 3]\n\n[Closing line]",
+    "example": "The 1-3-1 method for tweet ideas:\n\n1 observation from your week\n3 sentences on why it matters\n1 question to end on\n\nThat's the whole system."
+  }
+]
